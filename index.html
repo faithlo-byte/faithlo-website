@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faith Lo — Official</title>
+  <meta name="description" content="Faith Lo — Liberian underground hip-hop artist. Music, visuals, projects and updates.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#090909; --card:#111; --text:#f5f5f5; --muted:#9d9d9d; --line:#292929; --accent:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { background:var(--bg); color:var(--text); font-family:"DM Sans",sans-serif; line-height:1.5; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1120px,92%); margin:auto; }
+    nav { position:sticky; top:0; z-index:10; backdrop-filter:blur(14px); background:rgba(9,9,9,.82); border-bottom:1px solid rgba(255,255,255,.08); }
+    .nav-inner { height:72px; display:flex; align-items:center; justify-content:space-between; }
+    .logo { font-family:"Space Grotesk"; font-weight:700; letter-spacing:.08em; }
+    .nav-links { display:flex; gap:28px; font-size:14px; color:#cfcfcf; }
+    .nav-links a:hover { color:#fff; }
+    .hero { min-height:calc(100vh - 72px); display:grid; place-items:center; position:relative; overflow:hidden; }
+    .hero:before { content:""; position:absolute; width:520px; height:520px; border:1px solid #252525; border-radius:50%; left:-190px; top:15%; }
+    .hero:after { content:""; position:absolute; width:700px; height:700px; border:1px solid #1d1d1d; border-radius:50%; right:-320px; bottom:-300px; }
+    .hero-content { position:relative; z-index:1; padding:90px 0; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.28em; color:#aaa; font-size:12px; margin-bottom:22px; }
+    h1 { font-family:"Space Grotesk"; font-size:clamp(64px,13vw,155px); line-height:.82; letter-spacing:-.07em; max-width:900px; }
+    .hero p { max-width:560px; color:#aaa; margin-top:30px; font-size:17px; }
+    .buttons { display:flex; gap:12px; flex-wrap:wrap; margin-top:32px; }
+    .btn { padding:13px 20px; border:1px solid var(--line); border-radius:999px; font-weight:700; font-size:14px; }
+    .btn.primary { background:#fff; color:#080808; border-color:#fff; }
+    section { padding:100px 0; border-top:1px solid #1c1c1c; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:20px; margin-bottom:35px; }
+    .section-head h2 { font-family:"Space Grotesk"; font-size:clamp(34px,6vw,64px); letter-spacing:-.05em; }
+    .section-head span { color:#777; font-size:13px; }
+    .release { display:grid; grid-template-columns:1.15fr 1fr; gap:35px; align-items:center; }
+    .cover { aspect-ratio:1/1; background:linear-gradient(135deg,#1a1a1a,#050505); border:1px solid #2a2a2a; display:grid; place-items:center; position:relative; overflow:hidden; }
+    .cover:before { content:""; position:absolute; width:70%; aspect-ratio:1; border:1px solid #555; border-radius:50%; }
+    .cover-text { position:relative; z-index:1; text-align:center; font-family:"Space Grotesk"; }
+    .cover-text strong { display:block; font-size:clamp(38px,7vw,75px); letter-spacing:-.07em; }
+    .cover-text small { letter-spacing:.3em; color:#aaa; }
+    .release-info h3 { font-family:"Space Grotesk"; font-size:42px; letter-spacing:-.04em; }
+    .release-info p { color:#aaa; margin:15px 0 25px; max-width:480px; }
+    .tags { display:flex; gap:8px; flex-wrap:wrap; }
+    .tag { border:1px solid #303030; padding:7px 11px; border-radius:999px; color:#aaa; font-size:12px; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:15px; }
+    .card { border:1px solid #242424; background:#0e0e0e; padding:25px; min-height:180px; display:flex; flex-direction:column; justify-content:space-between; }
+    .card .num { color:#666; font-size:12px; }
+    .card h3 { font-family:"Space Grotesk"; font-size:25px; margin-top:30px; }
+    .card p { color:#888; font-size:14px; margin-top:7px; }
+    .about { display:grid; grid-template-columns:1fr 1fr; gap:60px; }
+    .about h2 { font-family:"Space Grotesk"; font-size:clamp(40px,6vw,70px); letter-spacing:-.05em; }
+    .about p { color:#aaa; font-size:17px; margin-bottom:18px; }
+    .contact { text-align:center; padding-bottom:120px; }
+    .contact h2 { font-family:"Space Grotesk"; font-size:clamp(42px,7vw,82px); letter-spacing:-.06em; }
+    .contact p { color:#999; margin:15px auto 28px; max-width:500px; }
+    footer { border-top:1px solid #1c1c1c; padding:25px 0; color:#666; font-size:13px; display:flex; justify-content:space-between; }
+    @media(max-width:760px) {
+      .nav-links { display:none; }
+      .release,.about { grid-template-columns:1fr; }
+      .cards { grid-template-columns:1fr; }
+      section { padding:70px 0; }
+      .section-head { align-items:start; flex-direction:column; }
+      footer { flex-direction:column; gap:8px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap nav-inner">
+      <a class="logo" href="#">FAITH LO</a>
+      <div class="nav-links">
+        <a href="#music">Music</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-content">
+        <div class="eyebrow">Liberia · Hip-Hop · Artist</div>
+        <h1>FAITH<br>LO.</h1>
+        <p>Music from the underground. A cinematic world built from sound, identity, growth and everything in between.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#music">Explore Music</a>
+          <a class="btn" href="#about">Enter The World</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="music">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Latest.</h2><span>01 / MUSIC</span>
+        </div>
+        <div class="release">
+          <div class="cover">
+            <div class="cover-text">
+              <small>FAITH LO PRESENTS</small>
+              <strong>thePACK</strong>
+              <small>2026 · TWO TRACKS</small>
+            </div>
+          </div>
+          <div class="release-info">
+            <div class="eyebrow">New Project</div>
+            <h3>thePACK</h3>
+            <p>A two-song statement. <b>TESTING</b> introduces what's coming, while <b>LOOPING</b> pushes the idea further — a glimpse into Faith Lo's evolving sound and mind.</p>
+            <div class="tags">
+              <span class="tag">TESTING</span><span class="tag">LOOPING</span><span class="tag">2026</span>
+            </div>
+            <div class="buttons">
+              <a class="btn primary" href="#contact">Listen / Updates</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Projects.</h2><span>02 / CATALOG</span>
+        </div>
+        <div class="cards">
+          <article class="card"><span class="num">01</span><div><h3>thePACK</h3><p>Two tracks. One statement.</p></div></article>
+          <article class="card"><span class="num">02</span><div><h3>Days Before Vintage</h3><p>A cinematic journey through growth, resilience and identity.</p></div></article>
+          <article class="card"><span class="num">03</span><div><h3>More Coming</h3><p>The catalog keeps moving.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <div>
+          <div class="eyebrow">03 / ABOUT</div>
+          <h2>Built from the ground up.</h2>
+        </div>
+        <div>
+          <p>Faith Lo is a Liberian underground hip-hop artist creating music across trap, conscious hip-hop and Afro-fusion influences.</p>
+          <p>The goal isn't just to drop songs. It's to build a world around them — projects with a story, a visual identity and a reason to exist.</p>
+          <p>This site is the beginning of that world.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <div class="eyebrow">04 / CONNECT</div>
+        <h2>Stay close.</h2>
+        <p>New music, visuals and project updates will live here. Social links can be added as the site grows.</p>
+        <div class="buttons" style="justify-content:center">
+          <a class="btn primary" href="#">Instagram</a>
+          <a class="btn" href="#">Audiomack</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 Faith Lo</span>
+    <span>Built for the journey.</span>
+  </footer>
+</body>
+</html>
